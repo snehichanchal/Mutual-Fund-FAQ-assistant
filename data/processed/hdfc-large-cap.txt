@@ -2,66 +2,66 @@
 
 | Date | NAV |
 | --- | --- |
-| 29 Nov 2023 | ₹967.75 |
-| 17 Dec 2023 | ₹1,033.07 |
-| 04 Jan 2024 | ₹1,056.92 |
-| 23 Jan 2024 | ₹1,053.87 |
-| 12 Feb 2024 | ₹1,068.56 |
-| 28 Feb 2024 | ₹1,083.27 |
-| 19 Mar 2024 | ₹1,072.29 |
-| 07 Apr 2024 | ₹1,120.41 |
-| 28 Apr 2024 | ₹1,124.53 |
-| 15 May 2024 | ₹1,116.63 |
-| 04 Jun 2024 | ₹1,122.26 |
-| 23 Jun 2024 | ₹1,169.10 |
-| 10 Jul 2024 | ₹1,211.47 |
-| 29 Jul 2024 | ₹1,238.82 |
-| 18 Aug 2024 | ₹1,230.31 |
-| 03 Sep 2024 | ₹1,258.77 |
-| 22 Sep 2024 | ₹1,302.60 |
-| 09 Oct 2024 | ₹1,249.13 |
-| 28 Oct 2024 | ₹1,215.42 |
-| 17 Nov 2024 | ₹1,168.69 |
-| 05 Dec 2024 | ₹1,228.85 |
-| 23 Dec 2024 | ₹1,180.44 |
-| 12 Jan 2025 | ₹1,141.96 |
-| 28 Jan 2025 | ₹1,147.34 |
-| 16 Feb 2025 | ₹1,134.31 |
-| 05 Mar 2025 | ₹1,118.36 |
-| 25 Mar 2025 | ₹1,162.04 |
-| 14 Apr 2025 | ₹1,156.74 |
-| 05 May 2025 | ₹1,193.94 |
-| 21 May 2025 | ₹1,206.59 |
-| 09 Jun 2025 | ₹1,228.57 |
-| 25 Jun 2025 | ₹1,245.81 |
-| 14 Jul 2025 | ₹1,238.85 |
-| 30 Jul 2025 | ₹1,222.70 |
-| 19 Aug 2025 | ₹1,237.77 |
-| 07 Sep 2025 | ₹1,226.08 |
-| 24 Sep 2025 | ₹1,229.18 |
-| 13 Oct 2025 | ₹1,237.32 |
-| 03 Nov 2025 | ₹1,256.12 |
-| 20 Nov 2025 | ₹1,271.14 |
-| 09 Dec 2025 | ₹1,260.89 |
-| 28 Dec 2025 | ₹1,270.02 |
-| 15 Jan 2026 | ₹1,273.05 |
-| 03 Feb 2026 | ₹1,274.20 |
-| 22 Feb 2026 | ₹1,276.67 |
-| 11 Mar 2026 | ₹1,177.04 |
-| 31 Mar 2026 | ₹1,121.23 |
-| 20 Apr 2026 | ₹1,218.19 |
-| 10 May 2026 | ₹1,185.39 |
-| 26 May 2026 | ₹1,193.44 |
-| 15 Jun 2026 | ₹1,203.64 |
-| 02 Jul 2026 | ₹1,234.16 |
-| 21 Jul 2026 | ₹1,226.74 |
-| 06 Aug 2026 | ₹1,251.73 |
-| 25 Aug 2026 | ₹1,247.08 |
-| 10 Sep 2026 | ₹1,208.62 |
-| 30 Sep 2026 | ₹1,151.92 |
-| 20 Oct 2026 | ₹1,150.29 |
-| 08 Nov 2026 | ₹1,260.67 |
-| 26 Nov 2026 | ₹1,283.74 |
+| 03 Dec 2023 | ₹998.32 |
+| 19 Dec 2023 | ₹1,018.49 |
+| 08 Jan 2024 | ₹1,049.55 |
+| 28 Jan 2024 | ₹1,070.85 |
+| 14 Feb 2024 | ₹1,078.35 |
+| 03 Mar 2024 | ₹1,107.17 |
+| 21 Mar 2024 | ₹1,090.01 |
+| 09 Apr 2024 | ₹1,125.60 |
+| 01 May 2024 | ₹1,125.74 |
+| 20 May 2024 | ₹1,125.72 |
+| 06 Jun 2024 | ₹1,155.05 |
+| 25 Jun 2024 | ₹1,184.76 |
+| 14 Jul 2024 | ₹1,221.92 |
+| 31 Jul 2024 | ₹1,248.95 |
+| 20 Aug 2024 | ₹1,239.96 |
+| 05 Sep 2024 | ₹1,241.13 |
+| 24 Sep 2024 | ₹1,303.80 |
+| 13 Oct 2024 | ₹1,257.22 |
+| 30 Oct 2024 | ₹1,207.17 |
+| 20 Nov 2024 | ₹1,165.01 |
+| 09 Dec 2024 | ₹1,225.65 |
+| 26 Dec 2024 | ₹1,183.32 |
+| 14 Jan 2025 | ₹1,151.95 |
+| 30 Jan 2025 | ₹1,161.85 |
+| 18 Feb 2025 | ₹1,136.72 |
+| 09 Mar 2025 | ₹1,109.32 |
+| 27 Mar 2025 | ₹1,163.77 |
+| 16 Apr 2025 | ₹1,182.42 |
+| 07 May 2025 | ₹1,191.02 |
+| 25 May 2025 | ₹1,220.80 |
+| 11 Jun 2025 | ₹1,216.97 |
+| 29 Jun 2025 | ₹1,247.85 |
+| 16 Jul 2025 | ₹1,235.90 |
+| 03 Aug 2025 | ₹1,219.50 |
+| 21 Aug 2025 | ₹1,230.22 |
+| 09 Sep 2025 | ₹1,230.55 |
+| 28 Sep 2025 | ₹1,216.75 |
+| 15 Oct 2025 | ₹1,255.57 |
+| 06 Nov 2025 | ₹1,245.80 |
+| 24 Nov 2025 | ₹1,265.60 |
+| 11 Dec 2025 | ₹1,274.90 |
+| 30 Dec 2025 | ₹1,279.95 |
+| 19 Jan 2026 | ₹1,248.11 |
+| 05 Feb 2026 | ₹1,269.65 |
+| 24 Feb 2026 | ₹1,271.41 |
+| 15 Mar 2026 | ₹1,162.89 |
+| 05 Apr 2026 | ₹1,132.94 |
+| 22 Apr 2026 | ₹1,201.53 |
+| 12 May 2026 | ₹1,161.96 |
+| 31 May 2026 | ₹1,160.64 |
+| 17 Jun 2026 | ₹1,212.71 |
+| 06 Jul 2026 | ₹1,242.74 |
+| 23 Jul 2026 | ₹1,215.98 |
+| 10 Aug 2026 | ₹1,249.68 |
+| 27 Aug 2026 | ₹1,245.29 |
+| 15 Sep 2026 | ₹1,192.40 |
+| 05 Oct 2026 | ₹1,168.62 |
+| 22 Oct 2026 | ₹1,133.76 |
+| 11 Nov 2026 | ₹1,274.09 |
+| 30 Nov 2026 | ₹1,299.19 |
 
 | ICICI Bank Ltd | Financial | Equity | 10.30% |
 | --- | --- | --- | --- |
@@ -209,10 +209,10 @@ Net Payables
 
 ## Sector Allocation
 
-| Fund returns | +10.5% | +12.6% | +13.5% | +13.2% |
+| Fund returns | +10.5% | +13.1% | +13.5% | +13.3% |
 | --- | --- | --- | --- | --- |
 | Category average (Equity Large Cap) | +12.3% | +11.2% | +13.8% | +13.2% |
-| Rank (Equity Large Cap) | 50 | 8 | 13 | -- |
+| Rank (Equity Large Cap) | 51 | 8 | 14 | -- |
 
 Fund benchmark
 
@@ -275,12 +275,12 @@ and take a few minutes to complete
 Once you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your
 investment objective and risk tolerance
 
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.19% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.33% since its inception.
 
 The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 30 Nov 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 01 Dec 2026...
 
-The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 30 Nov 2026.
+The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹37,466.30Cr as of 01 Dec 2026.
 
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -289,7 +289,7 @@ desired amount or if you wish to redeem the entire holding amount then select th
 You can select either SIP or Lumpsum investment of HDFC Large Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,283.74 as of 27 Nov 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,299.19 as of 01 Dec 2026.
 
 The PE ratio ratio of HDFC Large Cap Fund Direct Growth is determined by dividing the market price by
 its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value
