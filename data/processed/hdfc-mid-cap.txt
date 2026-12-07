@@ -2,65 +2,65 @@
 
 | Date | NAV |
 | --- | --- |
-| 05 Dec 2023 | ₹156.24 |
+| 06 Dec 2023 | ₹156.62 |
 | 25 Dec 2023 | ₹159.20 |
-| 10 Jan 2024 | ₹163.88 |
+| 11 Jan 2024 | ₹164.92 |
 | 31 Jan 2024 | ₹168.61 |
-| 18 Feb 2024 | ₹173.19 |
+| 19 Feb 2024 | ₹172.76 |
 | 06 Mar 2024 | ₹173.14 |
-| 26 Mar 2024 | ₹169.85 |
+| 27 Mar 2024 | ₹171.27 |
 | 15 Apr 2024 | ₹174.10 |
-| 05 May 2024 | ₹177.99 |
+| 06 May 2024 | ₹175.62 |
 | 23 May 2024 | ₹186.15 |
-| 10 Jun 2024 | ₹189.71 |
+| 11 Jun 2024 | ₹191.61 |
 | 30 Jun 2024 | ₹198.86 |
-| 17 Jul 2024 | ₹202.57 |
+| 18 Jul 2024 | ₹198.78 |
 | 05 Aug 2024 | ₹198.23 |
-| 22 Aug 2024 | ₹205.35 |
+| 25 Aug 2024 | ₹206.60 |
 | 10 Sep 2024 | ₹208.80 |
-| 26 Sep 2024 | ₹213.61 |
+| 29 Sep 2024 | ₹213.17 |
 | 16 Oct 2024 | ₹208.52 |
-| 04 Nov 2024 | ₹203.82 |
+| 05 Nov 2024 | ₹207.16 |
 | 25 Nov 2024 | ₹204.55 |
-| 11 Dec 2024 | ₹213.00 |
+| 12 Dec 2024 | ₹212.92 |
 | 31 Dec 2024 | ₹209.10 |
-| 16 Jan 2025 | ₹198.22 |
+| 19 Jan 2025 | ₹199.23 |
 | 04 Feb 2025 | ₹197.59 |
-| 20 Feb 2025 | ₹185.65 |
+| 23 Feb 2025 | ₹184.08 |
 | 12 Mar 2025 | ₹178.72 |
-| 31 Mar 2025 | ₹188.30 |
+| 01 Apr 2025 | ₹189.79 |
 | 22 Apr 2025 | ₹197.12 |
-| 11 May 2025 | ₹199.46 |
+| 12 May 2025 | ₹200.00 |
 | 28 May 2025 | ₹207.48 |
-| 15 Jun 2025 | ₹210.87 |
+| 16 Jun 2025 | ₹210.13 |
 | 02 Jul 2025 | ₹216.56 |
-| 20 Jul 2025 | ₹218.20 |
+| 21 Jul 2025 | ₹217.50 |
 | 06 Aug 2025 | ₹210.20 |
-| 25 Aug 2025 | ₹211.71 |
+| 27 Aug 2025 | ₹210.12 |
 | 14 Sep 2025 | ₹215.62 |
-| 30 Sep 2025 | ₹212.46 |
+| 02 Oct 2025 | ₹213.64 |
 | 22 Oct 2025 | ₹220.42 |
-| 10 Nov 2025 | ₹222.61 |
+| 11 Nov 2025 | ₹224.61 |
 | 27 Nov 2025 | ₹226.07 |
-| 15 Dec 2025 | ₹222.45 |
+| 16 Dec 2025 | ₹222.00 |
 | 04 Jan 2026 | ₹226.66 |
-| 21 Jan 2026 | ₹220.50 |
+| 22 Jan 2026 | ₹217.30 |
 | 10 Feb 2026 | ₹227.18 |
-| 26 Feb 2026 | ₹223.96 |
+| 01 Mar 2026 | ₹220.18 |
 | 18 Mar 2026 | ₹203.61 |
-| 07 Apr 2026 | ₹212.73 |
+| 08 Apr 2026 | ₹212.58 |
 | 27 Apr 2026 | ₹220.22 |
-| 14 May 2026 | ₹218.42 |
+| 17 May 2026 | ₹217.98 |
 | 03 Jun 2026 | ₹219.94 |
-| 21 Jun 2026 | ₹227.62 |
+| 22 Jun 2026 | ₹226.63 |
 | 09 Jul 2026 | ₹231.97 |
-| 27 Jul 2026 | ₹230.93 |
+| 28 Jul 2026 | ₹232.81 |
 | 13 Aug 2026 | ₹236.37 |
-| 31 Aug 2026 | ₹236.39 |
+| 01 Sep 2026 | ₹235.19 |
 | 20 Sep 2026 | ₹230.67 |
-| 07 Oct 2026 | ₹217.08 |
+| 08 Oct 2026 | ₹219.82 |
 | 27 Oct 2026 | ₹216.18 |
-| 15 Nov 2026 | ₹230.30 |
+| 16 Nov 2026 | ₹230.56 |
 | 03 Dec 2026 | ₹231.60 |
 
 | Repo | Unspecified | Repo | 7.02% |
@@ -377,9 +377,9 @@ investment objective and risk tolerance
 The HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.75% since its inception.
 
 The term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.59% as of 06 Dec 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.59% as of 07 Dec 2026...
 
-The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,00,687.07Cr as of 06 Dec 2026.
+The AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,00,687.07Cr as of 07 Dec 2026.
 
 If you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
