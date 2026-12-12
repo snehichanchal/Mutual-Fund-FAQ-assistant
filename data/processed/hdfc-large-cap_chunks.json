@@ -1,41 +1,41 @@
 [
   {
     "chunk_id": "hdfc-large-cap-chunk-01",
-    "text": "General: | Date | NAV |\n| --- | --- |\n| 10 Dec 2023 | ₹1,013.77 |\n| 28 Dec 2023 | ₹1,049.40 |\n| 15 Jan 2024 | ₹1,071.41 |\n| 05 Feb 2024 | ₹1,079.49 |\n| 21 Feb 2024 | ₹1,089.80 |\n| 12 Mar 2024 | ₹1,083.61 |\n| 31 Mar 2024 | ₹1,109.49 |\n| 21 Apr 2024 | ₹1,104.28 |\n| 08 May 2024 | ₹1,090.05 |\n| 28 May 2024 | ₹1,133.30 |\n| 13 Jun 2024 | ₹1,166.71 |\n| 03 Jul 2024 | ₹1,206.02 |\n| 22 Jul 2024 | ₹1,215.10 |\n| 08 Aug 2024 | ₹1,222.56 |\n| 27 Aug 2024 | ₹1,255.73 |\n| 15 Sep 2024 | ₹1,272.53 |\n| 02 Oct 2024 | ₹1,261.67 |\n| 21 Oct 2024 | ₹1,223.91 |\n| 07 Nov 2024 | ₹1,200.42 |",
+    "text": "General: | Date | NAV |\n| --- | --- |\n| 11 Dec 2023 | ₹1,007.90 |\n| 31 Dec 2023 | ₹1,050.31 |\n| 16 Jan 2024 | ₹1,052.19 |\n| 06 Feb 2024 | ₹1,079.83 |\n| 22 Feb 2024 | ₹1,090.07 |\n| 13 Mar 2024 | ₹1,091.46 |\n| 01 Apr 2024 | ₹1,109.84 |\n| 22 Apr 2024 | ₹1,106.26 |\n| 09 May 2024 | ₹1,097.49 |\n| 29 May 2024 | ₹1,125.27 |\n| 17 Jun 2024 | ₹1,171.27 |\n| 04 Jul 2024 | ₹1,207.81 |\n| 23 Jul 2024 | ₹1,214.83 |\n| 11 Aug 2024 | ₹1,221.74 |\n| 28 Aug 2024 | ₹1,259.39 |\n| 16 Sep 2024 | ₹1,275.28 |\n| 03 Oct 2024 | ₹1,252.22 |\n| 22 Oct 2024 | ₹1,220.07 |\n| 10 Nov 2024 | ₹1,200.43 |",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 297,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-large-cap-chunk-02",
-    "text": "General: | 02 Oct 2024 | ₹1,261.67 |\n| 21 Oct 2024 | ₹1,223.91 |\n| 07 Nov 2024 | ₹1,200.42 |\n| 28 Nov 2024 | ₹1,202.55 |\n| 17 Dec 2024 | ₹1,201.07 |\n| 05 Jan 2025 | ₹1,176.49 |\n| 22 Jan 2025 | ₹1,151.56 |\n| 09 Feb 2025 | ₹1,158.57 |\n| 27 Feb 2025 | ₹1,096.80 |\n| 18 Mar 2025 | ₹1,133.97 |\n| 06 Apr 2025 | ₹1,098.84 |\n| 27 Apr 2025 | ₹1,200.42 |\n| 15 May 2025 | ₹1,222.61 |\n| 02 Jun 2025 | ₹1,200.92 |\n| 19 Jun 2025 | ₹1,223.09 |\n| 07 Jul 2025 | ₹1,245.60 |\n| 24 Jul 2025 | ₹1,230.13 |\n| 11 Aug 2025 | ₹1,207.55 |\n| 01 Sep 2025 | ₹1,213.86 |\n| 17 Sep 2025 | ₹1,252.14 |",
+    "text": "General: | 03 Oct 2024 | ₹1,252.22 |\n| 22 Oct 2024 | ₹1,220.07 |\n| 10 Nov 2024 | ₹1,200.43 |\n| 01 Dec 2024 | ₹1,207.46 |\n| 18 Dec 2024 | ₹1,190.55 |\n| 06 Jan 2025 | ₹1,180.35 |\n| 23 Jan 2025 | ₹1,145.10 |\n| 10 Feb 2025 | ₹1,140.46 |\n| 02 Mar 2025 | ₹1,097.27 |\n| 19 Mar 2025 | ₹1,146.52 |\n| 07 Apr 2025 | ₹1,116.59 |\n| 28 Apr 2025 | ₹1,197.18 |\n| 18 May 2025 | ₹1,221.05 |\n| 03 Jun 2025 | ₹1,204.73 |\n| 22 Jun 2025 | ₹1,217.50 |\n| 08 Jul 2025 | ₹1,245.52 |\n| 27 Jul 2025 | ₹1,220.64 |\n| 12 Aug 2025 | ₹1,213.23 |\n| 02 Sep 2025 | ₹1,221.50 |\n| 18 Sep 2025 | ₹1,250.60 |",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 302,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-large-cap-chunk-03",
-    "text": "General: | 11 Aug 2025 | ₹1,207.55 |\n| 01 Sep 2025 | ₹1,213.86 |\n| 17 Sep 2025 | ₹1,252.14 |\n| 07 Oct 2025 | ₹1,233.69 |\n| 27 Oct 2025 | ₹1,265.26 |\n| 16 Nov 2025 | ₹1,273.89 |\n| 02 Dec 2025 | ₹1,270.04 |\n| 21 Dec 2025 | ₹1,278.41 |\n| 08 Jan 2026 | ₹1,269.87 |\n| 28 Jan 2026 | ₹1,247.60 |\n| 16 Feb 2026 | ₹1,279.28 |\n| 05 Mar 2026 | ₹1,219.41 |\n| 24 Mar 2026 | ₹1,157.98 |\n| 14 Apr 2026 | ₹1,200.53 |\n| 04 May 2026 | ₹1,187.11 |\n| 20 May 2026 | ₹1,175.18 |\n| 09 Jun 2026 | ₹1,159.41 |\n| 28 Jun 2026 | ₹1,210.96 |\n| 15 Jul 2026 | ₹1,231.72 |\n| 02 Aug 2026 | ₹1,267.42 |",
+    "text": "General: | 12 Aug 2025 | ₹1,213.23 |\n| 02 Sep 2025 | ₹1,221.50 |\n| 18 Sep 2025 | ₹1,250.60 |\n| 08 Oct 2025 | ₹1,237.53 |\n| 28 Oct 2025 | ₹1,273.41 |\n| 17 Nov 2025 | ₹1,270.26 |\n| 03 Dec 2025 | ₹1,271.26 |\n| 22 Dec 2025 | ₹1,279.98 |\n| 11 Jan 2026 | ₹1,272.32 |\n| 29 Jan 2026 | ₹1,244.19 |\n| 17 Feb 2026 | ₹1,282.15 |\n| 08 Mar 2026 | ₹1,195.36 |\n| 26 Mar 2026 | ₹1,134.54 |\n| 15 Apr 2026 | ₹1,199.59 |\n| 05 May 2026 | ₹1,206.94 |\n| 21 May 2026 | ₹1,178.66 |\n| 10 Jun 2026 | ₹1,159.48 |\n| 29 Jun 2026 | ₹1,211.25 |\n| 16 Jul 2026 | ₹1,239.11 |\n| 03 Aug 2026 | ₹1,258.94 |",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 302,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-large-cap-chunk-04",
-    "text": "General: | 28 Jun 2026 | ₹1,210.96 |\n| 15 Jul 2026 | ₹1,231.72 |\n| 02 Aug 2026 | ₹1,267.42 |\n| 19 Aug 2026 | ₹1,244.63 |\n| 06 Sep 2026 | ₹1,224.38 |\n| 24 Sep 2026 | ₹1,189.08 |\n| 13 Oct 2026 | ₹1,152.58 |\n| 02 Nov 2026 | ₹1,197.56 |\n| 19 Nov 2026 | ₹1,298.57 |\n| 09 Dec 2026 | ₹1,286.27 |\n\n| ICICI Bank Ltd | Financial | Equity | 10.36% |\n| --- | --- | --- | --- |\n| HDFC Bank Ltd | Financial | Equity | 8.09% |\n| Bharti Airtel Ltd | Technology | Equity | 7.04% |\n| Kotak Mahindra Bank Ltd | Financial | Equity | 6.64% |\n| Titan Company Ltd | Consumer Discretionary | Equity | 4.64% |\n| Torrent Pharmaceuticals Ltd | Healthcare | Equity | 3.93% |\n| Axis Bank Ltd | Financial | Equity | 3.56% |\n| Reliance Industries Ltd | Energy & Utilities | Equity | 3.32% |",
+    "text": "General: | 29 Jun 2026 | ₹1,211.25 |\n| 16 Jul 2026 | ₹1,239.11 |\n| 03 Aug 2026 | ₹1,258.94 |\n| 20 Aug 2026 | ₹1,245.13 |\n| 07 Sep 2026 | ₹1,218.25 |\n| 27 Sep 2026 | ₹1,170.11 |\n| 14 Oct 2026 | ₹1,169.42 |\n| 03 Nov 2026 | ₹1,207.09 |\n| 22 Nov 2026 | ₹1,277.91 |\n| 10 Dec 2026 | ₹1,300.15 |\n\n| ICICI Bank Ltd | Financial | Equity | 10.36% |\n| --- | --- | --- | --- |\n| HDFC Bank Ltd | Financial | Equity | 8.09% |\n| Bharti Airtel Ltd | Technology | Equity | 7.04% |\n| Kotak Mahindra Bank Ltd | Financial | Equity | 6.64% |\n| Titan Company Ltd | Consumer Discretionary | Equity | 4.64% |\n| Torrent Pharmaceuticals Ltd | Healthcare | Equity | 3.93% |\n| Axis Bank Ltd | Financial | Equity | 3.56% |\n| Reliance Industries Ltd | Energy & Utilities | Equity | 3.32% |",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 296,
     "chunk_type": "split_table"
   },
@@ -45,7 +45,7 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 297,
     "chunk_type": "split_table"
   },
@@ -55,7 +55,7 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 290,
     "chunk_type": "split_table"
   },
@@ -65,7 +65,7 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 290,
     "chunk_type": "split_table"
   },
@@ -75,7 +75,7 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 335,
     "chunk_type": "split_table"
   },
@@ -85,27 +85,27 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 109,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-large-cap-chunk-10",
-    "text": "Sector Allocation: | Fund returns | +8.3% | +12.0% | +13.3% | +13.2% |\n| --- | --- | --- | --- | --- |\n| Category average (Equity Large Cap) | +10.8% | +11.2% | +13.9% | +13.2% |\n| Rank (Equity Large Cap) | 55 | 10 | 15 | -- |\n\nFund benchmark\n\nNIFTY 100 Total Return Index\n\nScheme Information Document(SID)\n\nRank (total assets)\n\n#2 in India\n\nTotal AUM\n\n₹9,33,671.14 Cr\n\nDate of Incorporation\n\n09 Dec 1999\n\nPhone\n\n022 – 66316333\n\nE-mail\n\nWebsite\n\nLaunch Date\n\nAddress\n\n\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020\n\nCustodian\n\nHDFC Bank\n\nRegistrar & Transfer Agent\n\nCams\n\nEmail\n\n7th Floor, Tower II, Rayala Towers, 158, Anna Salai,\n\n| Name |\n| --- |\n| HDFC Large Cap Fund Direct IDCW |\n\nYou can easily invest in HDFC Large Cap Fund Direct Growth in a hassle-free manner on Groww. The\nprocess is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:\n\nLog on to your Groww account\n\nSearch for HDFC Large Cap Fund Direct Growth from the search box\n",
+    "text": "Sector Allocation: | Fund returns | +8.6% | +12.2% | +13.4% | +13.3% |\n| --- | --- | --- | --- | --- |\n| Category average (Equity Large Cap) | +10.8% | +11.2% | +13.9% | +13.2% |\n| Rank (Equity Large Cap) | 55 | 9 | 15 | -- |\n\nFund benchmark\n\nNIFTY 100 Total Return Index\n\nScheme Information Document(SID)\n\nRank (total assets)\n\n#2 in India\n\nTotal AUM\n\n₹10,01,290.28 Cr\n\nDate of Incorporation\n\n09 Dec 1999\n\nPhone\n\n022 – 66316333\n\nE-mail\n\nWebsite\n\nLaunch Date\n\nAddress\n\n\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020\n\nCustodian\n\nHDFC Bank\n\nRegistrar & Transfer Agent\n\nCams\n\nEmail\n\n7th Floor, Tower II, Rayala Towers, 158, Anna Salai,\n\n| Name |\n| --- |\n| HDFC Large Cap Fund Direct IDCW |\n\nYou can easily invest in HDFC Large Cap Fund Direct Growth in a hassle-free manner on Groww. The\nprocess is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:\n\nLog on to your Groww account\n\nSearch for HDFC Large Cap Fund Direct Growth from the search box\n",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 323,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-large-cap-chunk-11",
-    "text": "Sector Allocation: process is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:\n\nLog on to your Groww account\n\nSearch for HDFC Large Cap Fund Direct Growth from the search box\n\nIn order to invest, you will have to complete all the KYC formalities which are completely online and paperless\nand take a few minutes to complete\n\nOnce you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your\ninvestment objective and risk tolerance\n\nThe HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.17% since its inception.\n\nThe term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual\ncharges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 11 Dec 2026...\n\nThe AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 11 Dec 2026.\n\nIf you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or\nweb and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your",
+    "text": "Sector Allocation: process is extremely simple, quick and completely paperless. Invest in a few minutes with the following steps:\n\nLog on to your Groww account\n\nSearch for HDFC Large Cap Fund Direct Growth from the search box\n\nIn order to invest, you will have to complete all the KYC formalities which are completely online and paperless\nand take a few minutes to complete\n\nOnce you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your\ninvestment objective and risk tolerance\n\nThe HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.26% since its inception.\n\nThe term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual\ncharges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 12 Dec 2026...\n\nThe AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 12 Dec 2026.\n\nIf you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or\nweb and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your",
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 297,
     "chunk_type": "split_table"
   },
@@ -115,7 +115,7 @@
     "scheme_name": "HDFC Large Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "token_count": 180,
     "chunk_type": "split_table"
   }
