@@ -2,66 +2,66 @@
 
 | Date | NAV |
 | --- | --- |
-| 13 Dec 2023 | ₹19.94 |
-| 01 Jan 2024 | ₹20.38 |
-| 18 Jan 2024 | ₹19.91 |
-| 07 Feb 2024 | ₹20.01 |
-| 26 Feb 2024 | ₹19.89 |
-| 14 Mar 2024 | ₹21.04 |
-| 03 Apr 2024 | ₹22.34 |
-| 23 Apr 2024 | ₹22.90 |
-| 13 May 2024 | ₹23.07 |
-| 30 May 2024 | ₹23.16 |
-| 19 Jun 2024 | ₹23.06 |
-| 07 Jul 2024 | ₹23.26 |
-| 25 Jul 2024 | ₹22.50 |
-| 12 Aug 2024 | ₹22.44 |
-| 01 Sep 2024 | ₹22.77 |
-| 17 Sep 2024 | ₹23.32 |
-| 07 Oct 2024 | ₹23.97 |
-| 23 Oct 2024 | ₹24.84 |
-| 12 Nov 2024 | ₹23.82 |
-| 02 Dec 2024 | ₹24.20 |
-| 19 Dec 2024 | ₹23.93 |
-| 07 Jan 2025 | ₹24.59 |
-| 26 Jan 2025 | ₹25.55 |
-| 11 Feb 2025 | ₹26.97 |
-| 03 Mar 2025 | ₹27.30 |
-| 20 Mar 2025 | ₹27.92 |
-| 08 Apr 2025 | ₹28.27 |
-| 29 Apr 2025 | ₹29.89 |
-| 19 May 2025 | ₹29.46 |
-| 04 Jun 2025 | ₹30.89 |
-| 23 Jun 2025 | ₹30.60 |
-| 09 Jul 2025 | ₹30.47 |
-| 28 Jul 2025 | ₹30.90 |
-| 13 Aug 2025 | ₹31.39 |
-| 03 Sep 2025 | ₹33.24 |
-| 21 Sep 2025 | ₹35.13 |
-| 09 Oct 2025 | ₹38.01 |
-| 29 Oct 2025 | ₹37.56 |
-| 18 Nov 2025 | ₹38.51 |
-| 04 Dec 2025 | ₹40.32 |
-| 23 Dec 2025 | ₹42.75 |
-| 11 Jan 2026 | ₹44.01 |
-| 01 Feb 2026 | ₹44.43 |
-| 17 Feb 2026 | ₹46.96 |
-| 09 Mar 2026 | ₹49.83 |
-| 26 Mar 2026 | ₹44.35 |
-| 16 Apr 2026 | ₹47.05 |
-| 05 May 2026 | ₹46.76 |
-| 24 May 2026 | ₹49.22 |
-| 10 Jun 2026 | ₹44.99 |
-| 30 Jun 2026 | ₹43.53 |
-| 16 Jul 2026 | ₹43.70 |
-| 04 Aug 2026 | ₹45.06 |
-| 20 Aug 2026 | ₹49.50 |
-| 08 Sep 2026 | ₹47.46 |
-| 27 Sep 2026 | ₹45.76 |
-| 15 Oct 2026 | ₹45.33 |
-| 03 Nov 2026 | ₹43.86 |
-| 24 Nov 2026 | ₹37.81 |
-| 10 Dec 2026 | ₹39.38 |
+| 17 Dec 2023 | ₹19.84 |
+| 03 Jan 2024 | ₹20.13 |
+| 23 Jan 2024 | ₹19.95 |
+| 11 Feb 2024 | ₹19.90 |
+| 28 Feb 2024 | ₹19.87 |
+| 18 Mar 2024 | ₹20.91 |
+| 07 Apr 2024 | ₹22.74 |
+| 25 Apr 2024 | ₹23.20 |
+| 15 May 2024 | ₹23.45 |
+| 03 Jun 2024 | ₹22.90 |
+| 23 Jun 2024 | ₹22.93 |
+| 09 Jul 2024 | ₹23.31 |
+| 29 Jul 2024 | ₹21.94 |
+| 15 Aug 2024 | ₹22.45 |
+| 03 Sep 2024 | ₹22.58 |
+| 19 Sep 2024 | ₹23.55 |
+| 09 Oct 2024 | ₹23.77 |
+| 27 Oct 2024 | ₹24.79 |
+| 17 Nov 2024 | ₹23.69 |
+| 04 Dec 2024 | ₹24.21 |
+| 23 Dec 2024 | ₹24.03 |
+| 09 Jan 2025 | ₹24.81 |
+| 28 Jan 2025 | ₹25.61 |
+| 13 Feb 2025 | ₹27.29 |
+| 05 Mar 2025 | ₹27.17 |
+| 24 Mar 2025 | ₹27.70 |
+| 14 Apr 2025 | ₹29.37 |
+| 04 May 2025 | ₹30.32 |
+| 21 May 2025 | ₹30.15 |
+| 08 Jun 2025 | ₹30.37 |
+| 25 Jun 2025 | ₹30.63 |
+| 13 Jul 2025 | ₹30.95 |
+| 30 Jul 2025 | ₹31.01 |
+| 18 Aug 2025 | ₹31.08 |
+| 07 Sep 2025 | ₹33.96 |
+| 23 Sep 2025 | ₹35.72 |
+| 13 Oct 2025 | ₹39.66 |
+| 02 Nov 2025 | ₹37.74 |
+| 20 Nov 2025 | ₹38.50 |
+| 08 Dec 2025 | ₹40.10 |
+| 28 Dec 2025 | ₹42.72 |
+| 13 Jan 2026 | ₹44.66 |
+| 03 Feb 2026 | ₹49.04 |
+| 19 Feb 2026 | ₹48.10 |
+| 11 Mar 2026 | ₹49.99 |
+| 30 Mar 2026 | ₹45.57 |
+| 20 Apr 2026 | ₹47.23 |
+| 07 May 2026 | ₹46.93 |
+| 26 May 2026 | ₹48.69 |
+| 14 Jun 2026 | ₹46.80 |
+| 02 Jul 2026 | ₹45.37 |
+| 20 Jul 2026 | ₹44.43 |
+| 06 Aug 2026 | ₹46.52 |
+| 24 Aug 2026 | ₹50.03 |
+| 10 Sep 2026 | ₹47.21 |
+| 29 Sep 2026 | ₹45.88 |
+| 20 Oct 2026 | ₹44.55 |
+| 05 Nov 2026 | ₹43.81 |
+| 26 Nov 2026 | ₹39.07 |
+| 14 Dec 2026 | ₹38.98 |
 
 | HDFC Gold ETF | Unspecified | Mutual Fund | 99.99% |
 | --- | --- | --- | --- |
@@ -76,10 +76,10 @@ Net Payables
 
 ## Sector Allocation
 
-| Fund returns | +26.0% | +20.3% | +15.2% | +9.5% |
+| Fund returns | +24.9% | +19.8% | +15.1% | +9.4% |
 | --- | --- | --- | --- | --- |
 | Category average (Commodities Gold) | +27.8% | +21.4% | +16.1% | +11.5% |
-| Rank (Commodities Gold) | 7 | 6 | 3 | -- |
+| Rank (Commodities Gold) | 7 | 7 | 3 | -- |
 
 Fund benchmark
 
@@ -136,12 +136,12 @@ and take a few minutes to complete
 Once you are done with that, you can start investing in HDFC Gold ETF Fund of Fund Direct Plan Growth as SIP or lumpsum as per your
 investment objective and risk tolerance
 
-The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.53% since its inception.
+The HDFC Gold ETF Fund of Fund Direct Plan Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 9.43% since its inception.
 
 The term Expense Ratio used for HDFC Gold ETF Fund of Fund Direct Plan Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.20% as of 14 Dec 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is 0.17% as of 15 Dec 2026...
 
-The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 14 Dec 2026.
+The AUM, short for Assets Under Management of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹10,098.54Cr as of 15 Dec 2026.
 
 If you want to sell your HDFC Gold ETF Fund of Fund Direct Plan Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -150,7 +150,7 @@ desired amount or if you wish to redeem the entire holding amount then select th
 You can select either SIP or Lumpsum investment of HDFC Gold ETF Fund of Fund Direct Plan Growth based on
 your investment objective and risk tolerance.
 
-The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹39.38 as of 11 Dec 2026.
+The NAV of HDFC Gold ETF Fund of Fund Direct Plan Growth is ₹38.98 as of 15 Dec 2026.
 
 The PE ratio ratio of HDFC Gold ETF Fund of Fund Direct Plan Growth is determined by dividing the market price by
 its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value
