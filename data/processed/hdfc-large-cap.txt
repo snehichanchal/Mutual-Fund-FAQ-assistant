@@ -1,67 +1,69 @@
 ## General
 
+Use left and right arrow keys to step through sampled data points.
+
 | Date | NAV |
 | --- | --- |
-| 21 Dec 2023 | ₹1,029.58 |
-| 09 Jan 2024 | ₹1,051.52 |
-| 30 Jan 2024 | ₹1,066.73 |
-| 15 Feb 2024 | ₹1,084.75 |
-| 05 Mar 2024 | ₹1,113.91 |
-| 25 Mar 2024 | ₹1,088.58 |
-| 14 Apr 2024 | ₹1,104.01 |
-| 02 May 2024 | ₹1,119.38 |
-| 22 May 2024 | ₹1,144.65 |
-| 09 Jun 2024 | ₹1,155.36 |
-| 27 Jun 2024 | ₹1,189.04 |
-| 15 Jul 2024 | ₹1,222.25 |
-| 04 Aug 2024 | ₹1,205.16 |
-| 21 Aug 2024 | ₹1,241.29 |
-| 09 Sep 2024 | ₹1,253.01 |
-| 25 Sep 2024 | ₹1,309.43 |
-| 15 Oct 2024 | ₹1,252.40 |
-| 03 Nov 2024 | ₹1,195.86 |
-| 24 Nov 2024 | ₹1,206.52 |
-| 10 Dec 2024 | ₹1,225.69 |
-| 30 Dec 2024 | ₹1,178.57 |
-| 15 Jan 2025 | ₹1,157.79 |
-| 03 Feb 2025 | ₹1,174.41 |
-| 19 Feb 2025 | ₹1,137.34 |
-| 11 Mar 2025 | ₹1,108.60 |
-| 30 Mar 2025 | ₹1,163.68 |
-| 21 Apr 2025 | ₹1,195.26 |
-| 08 May 2025 | ₹1,181.03 |
-| 27 May 2025 | ₹1,210.33 |
-| 12 Jun 2025 | ₹1,207.34 |
-| 01 Jul 2025 | ₹1,242.82 |
-| 17 Jul 2025 | ₹1,229.38 |
-| 05 Aug 2025 | ₹1,211.43 |
-| 24 Aug 2025 | ₹1,233.51 |
-| 11 Sep 2025 | ₹1,236.01 |
-| 29 Sep 2025 | ₹1,216.06 |
-| 19 Oct 2025 | ₹1,265.17 |
-| 09 Nov 2025 | ₹1,251.31 |
-| 26 Nov 2025 | ₹1,281.01 |
-| 14 Dec 2025 | ₹1,273.53 |
-| 01 Jan 2026 | ₹1,293.23 |
-| 20 Jan 2026 | ₹1,243.95 |
-| 09 Feb 2026 | ₹1,283.75 |
-| 25 Feb 2026 | ₹1,274.86 |
-| 17 Mar 2026 | ₹1,182.32 |
-| 06 Apr 2026 | ₹1,139.39 |
-| 26 Apr 2026 | ₹1,197.97 |
-| 13 May 2026 | ₹1,176.10 |
-| 02 Jun 2026 | ₹1,163.96 |
-| 18 Jun 2026 | ₹1,210.15 |
-| 08 Jul 2026 | ₹1,227.57 |
-| 26 Jul 2026 | ₹1,229.57 |
-| 12 Aug 2026 | ₹1,247.92 |
-| 30 Aug 2026 | ₹1,243.32 |
-| 17 Sep 2026 | ₹1,202.68 |
-| 06 Oct 2026 | ₹1,161.31 |
-| 26 Oct 2026 | ₹1,148.35 |
-| 12 Nov 2026 | ₹1,264.56 |
-| 02 Dec 2026 | ₹1,286.73 |
-| 20 Dec 2026 | ₹1,287.66 |
+| 25 Dec 2023 | ₹1,035.30 |
+| 10 Jan 2024 | ₹1,053.55 |
+| 31 Jan 2024 | ₹1,065.52 |
+| 18 Feb 2024 | ₹1,085.79 |
+| 06 Mar 2024 | ₹1,116.65 |
+| 26 Mar 2024 | ₹1,093.36 |
+| 15 Apr 2024 | ₹1,098.09 |
+| 05 May 2024 | ₹1,116.65 |
+| 23 May 2024 | ₹1,147.00 |
+| 10 Jun 2024 | ₹1,154.75 |
+| 30 Jun 2024 | ₹1,194.03 |
+| 17 Jul 2024 | ₹1,228.70 |
+| 05 Aug 2024 | ₹1,200.20 |
+| 22 Aug 2024 | ₹1,243.16 |
+| 10 Sep 2024 | ₹1,245.71 |
+| 26 Sep 2024 | ₹1,306.52 |
+| 16 Oct 2024 | ₹1,239.44 |
+| 04 Nov 2024 | ₹1,206.61 |
+| 25 Nov 2024 | ₹1,202.95 |
+| 11 Dec 2024 | ₹1,218.57 |
+| 31 Dec 2024 | ₹1,183.01 |
+| 16 Jan 2025 | ₹1,154.26 |
+| 04 Feb 2025 | ₹1,172.24 |
+| 20 Feb 2025 | ₹1,131.17 |
+| 12 Mar 2025 | ₹1,105.77 |
+| 31 Mar 2025 | ₹1,145.75 |
+| 22 Apr 2025 | ₹1,202.08 |
+| 11 May 2025 | ₹1,218.82 |
+| 28 May 2025 | ₹1,214.32 |
+| 15 Jun 2025 | ₹1,215.81 |
+| 02 Jul 2025 | ₹1,238.50 |
+| 20 Jul 2025 | ₹1,237.47 |
+| 06 Aug 2025 | ₹1,213.05 |
+| 25 Aug 2025 | ₹1,220.05 |
+| 14 Sep 2025 | ₹1,235.22 |
+| 30 Sep 2025 | ₹1,227.38 |
+| 22 Oct 2025 | ₹1,263.37 |
+| 10 Nov 2025 | ₹1,256.20 |
+| 27 Nov 2025 | ₹1,282.04 |
+| 15 Dec 2025 | ₹1,268.25 |
+| 04 Jan 2026 | ₹1,290.29 |
+| 21 Jan 2026 | ₹1,249.55 |
+| 10 Feb 2026 | ₹1,285.86 |
+| 26 Feb 2026 | ₹1,258.18 |
+| 18 Mar 2026 | ₹1,143.26 |
+| 07 Apr 2026 | ₹1,185.63 |
+| 27 Apr 2026 | ₹1,190.23 |
+| 14 May 2026 | ₹1,175.45 |
+| 03 Jun 2026 | ₹1,166.33 |
+| 21 Jun 2026 | ₹1,215.44 |
+| 09 Jul 2026 | ₹1,236.78 |
+| 27 Jul 2026 | ₹1,229.19 |
+| 13 Aug 2026 | ₹1,246.77 |
+| 31 Aug 2026 | ₹1,237.34 |
+| 20 Sep 2026 | ₹1,206.39 |
+| 07 Oct 2026 | ₹1,140.67 |
+| 27 Oct 2026 | ₹1,147.90 |
+| 15 Nov 2026 | ₹1,272.53 |
+| 03 Dec 2026 | ₹1,286.99 |
+| 21 Dec 2026 | ₹1,279.11 |
 
 | ICICI Bank Ltd | Financial | Equity | 10.36% |
 | --- | --- | --- | --- |
@@ -215,10 +217,114 @@ Net Payables
 
 ## Sector Allocation
 
-| Fund returns | +7.9% | +13.0% | +13.6% | +13.2% |
-| --- | --- | --- | --- | --- |
-| Category average (Equity Large Cap) | +9.4% | +11.5% | +13.8% | +13.1% |
-| Rank (Equity Large Cap) | 51 | 9 | 11 | -- |
+Min. for 1st investment
+
+Min. for 2nd investment
+
+Min. for SIP
+
+| +7.9% | +13.0% | +13.6% | +13.2% |
+| --- | --- | --- | --- |
+| +9.4% | +11.5% | +13.8% | +13.1% |
+| 51 | 9 | 11 | -- |
+
+HDFC Large Cap Fund Direct Growth
+
+HDFC Business Cycle Fund Direct Growth
+
+HDFC Defence Fund Direct Growth
+
+HDFC Flexi Cap Direct Plan Growth
+
+HDFC Focused Fund Direct Growth
+
+HDFC Infrastructure Fund Direct Growth
+
+HDFC Conservative Hybrid Fund Direct Growth
+
+HDFC Mid Cap Fund Direct Growth
+
+HDFC Equity Savings Direct Plan Growth
+
+HDFC Multi Asset Allocation Fund Direct Growth
+
+HDFC Aggressive Hybrid Fund Direct Plan Growth
+
+HDFC Large & Mid Cap Fund Direct Growth
+
+HDFC Small Cap Fund Direct Growth
+
+HDFC Dividend Yield Fund Direct Growth
+
+HDFC Housing Opportunities Fund Direct Growth
+
+HDFC Multi Asset Active FoF Direct Growth
+
+HDFC Banking & Financial Services Fund Direct Growth
+
+HDFC Multi Cap Fund Direct Growth
+
+HDFC MNC Fund Direct Growth
+
+HDFC Consumption Fund Direct Growth
+
+HDFC Transportation and Logistics Fund Direct Growth
+
+HDFC Technology Fund Direct Growth
+
+HDFC Pharma And Healthcare Fund Direct Growth
+
+HDFC Manufacturing Fund Direct Growth
+
+HDFC Innovation Fund Direct Growth
+
+HDFC Gold Silver Passive FoF Direct Growth
+
+HDFC Value Fund Direct Plan Growth
+
+HDFC Ultra Short to Short Term Fund Direct Growth
+
+HDFC Floating Interest Rates Fund Direct Plan Growth
+
+HDFC Balanced Advantage Fund Direct Growth
+
+HDFC Dynamic Term Fund Direct Plan Growth
+
+HDFC Medium Term Fund Direct Growth
+
+HDFC Medium to Long Term Fund Direct Growth
+
+HDFC Corporate Bond Fund Direct Plan Growth
+
+HDFC Short Term Fund Direct Plan Growth
+
+HDFC ELSS Tax Saver Fund Direct Plan Growth
+
+H SIF Hybrid Long Short Fund Direct Growth
+
+H SIF Equity Ex Top 100 Long Short Fund Direct Growth
+
+HDFC Credit Risk Fund Direct Growth
+
+HDFC Banking and PSU Debt Fund Direct Growth
+
+HDFC Arbitrage Fund Direct Growth
+
+HDFC Ultra Short Term Fund Direct Growth
+
+HDFC Liquid Direct Plan Growth
+
+HDFC Money Market Fund Direct Growth
+
+HDFC Retirement Fund Equity Plan Direct Growth
+
+HDFC Retirement Fund Hybrid Equity Plan Direct Growth
+
+HDFC Retirement Fund Hybrid Debt Plan Direct Growth
+
+HDFC Long Term Fund Direct Growth
+
+HDFC Children's Fund Direct Plan
 
 Fund benchmark
 
@@ -244,7 +350,11 @@ Phone
 
 E-mail
 
+shareholders.relations@hdfcfund.com
+
 Website
+
+http://www.hdfcfund.com
 
 Launch Date
 
@@ -261,6 +371,10 @@ Registrar & Transfer Agent
 Cams
 
 Email
+
+enq_h@camsonline.com
+
+www.camsonline.com
 
 7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
 
@@ -284,9 +398,9 @@ investment objective and risk tolerance
 The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.15% since its inception.
 
 The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 22 Dec 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 23 Dec 2026...
 
-The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 22 Dec 2026.
+The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 23 Dec 2026.
 
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -295,7 +409,7 @@ desired amount or if you wish to redeem the entire holding amount then select th
 You can select either SIP or Lumpsum investment of HDFC Large Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,287.66 as of 21 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,279.11 as of 22 Dec 2026.
 
 The PE ratio ratio of HDFC Large Cap Fund Direct Growth is determined by dividing the market price by
 its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value
