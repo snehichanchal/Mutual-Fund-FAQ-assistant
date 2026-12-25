@@ -1,41 +1,41 @@
 [
   {
     "chunk_id": "hdfc-mid-cap-chunk-01",
-    "text": "General: Use left and right arrow keys to step through sampled data points.\n\n| Date | NAV |\n| --- | --- |\n| 25 Dec 2023 | ₹159.20 |\n| 11 Jan 2024 | ₹164.92 |\n| 31 Jan 2024 | ₹168.61 |\n| 19 Feb 2024 | ₹172.76 |\n| 06 Mar 2024 | ₹173.14 |\n| 27 Mar 2024 | ₹171.27 |\n| 15 Apr 2024 | ₹174.10 |\n| 06 May 2024 | ₹175.62 |\n| 23 May 2024 | ₹186.15 |\n| 11 Jun 2024 | ₹191.61 |\n| 30 Jun 2024 | ₹198.86 |\n| 18 Jul 2024 | ₹198.78 |\n| 05 Aug 2024 | ₹198.23 |\n| 25 Aug 2024 | ₹206.60 |\n| 10 Sep 2024 | ₹208.80 |\n| 29 Sep 2024 | ₹213.17 |\n| 16 Oct 2024 | ₹208.52 |\n| 05 Nov 2024 | ₹207.16 |\n| 25 Nov 2024 | ₹204.55 |\n| 12 Dec 2024 | ₹212.92 |\n| 31 Dec 2024 | ₹209.10 |",
+    "text": "General: Use left and right arrow keys to step through sampled data points.\n\n| Date | NAV |\n| --- | --- |\n| 25 Dec 2023 | ₹159.20 |\n| 11 Jan 2024 | ₹164.92 |\n| 31 Jan 2024 | ₹168.61 |\n| 19 Feb 2024 | ₹172.76 |\n| 06 Mar 2024 | ₹173.14 |\n| 27 Mar 2024 | ₹171.27 |\n| 15 Apr 2024 | ₹174.10 |\n| 06 May 2024 | ₹175.62 |\n| 23 May 2024 | ₹186.15 |\n| 11 Jun 2024 | ₹191.61 |\n| 30 Jun 2024 | ₹198.86 |\n| 18 Jul 2024 | ₹198.78 |\n| 05 Aug 2024 | ₹198.23 |\n| 25 Aug 2024 | ₹206.60 |\n| 10 Sep 2024 | ₹208.80 |\n| 29 Sep 2024 | ₹213.17 |\n| 16 Oct 2024 | ₹208.52 |\n| 05 Nov 2024 | ₹207.16 |\n| 25 Nov 2024 | ₹204.55 |\n| 12 Dec 2024 | ₹212.92 |\n| 01 Jan 2025 | ₹211.22 |",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 298,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-02",
-    "text": "General: | 25 Nov 2024 | ₹204.55 |\n| 12 Dec 2024 | ₹212.92 |\n| 31 Dec 2024 | ₹209.10 |\n| 19 Jan 2025 | ₹199.23 |\n| 04 Feb 2025 | ₹197.59 |\n| 23 Feb 2025 | ₹184.08 |\n| 12 Mar 2025 | ₹178.72 |\n| 01 Apr 2025 | ₹189.79 |\n| 22 Apr 2025 | ₹197.12 |\n| 12 May 2025 | ₹200.00 |\n| 28 May 2025 | ₹207.48 |\n| 16 Jun 2025 | ₹210.13 |\n| 02 Jul 2025 | ₹216.56 |\n| 21 Jul 2025 | ₹217.50 |\n| 06 Aug 2025 | ₹210.20 |\n| 27 Aug 2025 | ₹210.12 |\n| 14 Sep 2025 | ₹215.62 |\n| 02 Oct 2025 | ₹213.64 |\n| 22 Oct 2025 | ₹220.42 |\n| 11 Nov 2025 | ₹224.61 |\n| 27 Nov 2025 | ₹226.07 |\n| 16 Dec 2025 | ₹222.00 |\n| 04 Jan 2026 | ₹226.66 |",
+    "text": "General: | 25 Nov 2024 | ₹204.55 |\n| 12 Dec 2024 | ₹212.92 |\n| 01 Jan 2025 | ₹211.22 |\n| 19 Jan 2025 | ₹199.23 |\n| 05 Feb 2025 | ₹196.22 |\n| 23 Feb 2025 | ₹184.08 |\n| 16 Mar 2025 | ₹179.95 |\n| 01 Apr 2025 | ₹189.79 |\n| 23 Apr 2025 | ₹197.24 |\n| 12 May 2025 | ₹200.00 |\n| 29 May 2025 | ₹206.90 |\n| 16 Jun 2025 | ₹210.13 |\n| 03 Jul 2025 | ₹217.53 |\n| 21 Jul 2025 | ₹217.50 |\n| 07 Aug 2025 | ₹208.66 |\n| 27 Aug 2025 | ₹210.12 |\n| 15 Sep 2025 | ₹217.03 |\n| 02 Oct 2025 | ₹213.64 |\n| 23 Oct 2025 | ₹219.56 |\n| 11 Nov 2025 | ₹224.61 |\n| 30 Nov 2025 | ₹225.84 |\n| 16 Dec 2025 | ₹222.00 |\n| 05 Jan 2026 | ₹226.63 |",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 301,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-03",
-    "text": "General: | 27 Nov 2025 | ₹226.07 |\n| 16 Dec 2025 | ₹222.00 |\n| 04 Jan 2026 | ₹226.66 |\n| 22 Jan 2026 | ₹217.30 |\n| 10 Feb 2026 | ₹227.18 |\n| 01 Mar 2026 | ₹220.18 |\n| 18 Mar 2026 | ₹203.61 |\n| 08 Apr 2026 | ₹212.58 |\n| 27 Apr 2026 | ₹220.22 |\n| 17 May 2026 | ₹217.98 |\n| 03 Jun 2026 | ₹219.94 |\n| 22 Jun 2026 | ₹226.63 |\n| 09 Jul 2026 | ₹231.97 |\n| 28 Jul 2026 | ₹232.81 |\n| 13 Aug 2026 | ₹236.37 |\n| 01 Sep 2026 | ₹235.19 |\n| 20 Sep 2026 | ₹230.67 |\n| 08 Oct 2026 | ₹219.82 |\n| 27 Oct 2026 | ₹216.18 |\n| 16 Nov 2026 | ₹230.56 |\n| 03 Dec 2026 | ₹231.60 |\n| 22 Dec 2026 | ₹233.24 |\n\n| Repo | Unspecified | Repo | 6.04% |",
+    "text": "General: | 30 Nov 2025 | ₹225.84 |\n| 16 Dec 2025 | ₹222.00 |\n| 05 Jan 2026 | ₹226.63 |\n| 26 Jan 2026 | ₹217.85 |\n| 11 Feb 2026 | ₹226.10 |\n| 03 Mar 2026 | ₹214.60 |\n| 19 Mar 2026 | ₹204.94 |\n| 09 Apr 2026 | ₹215.55 |\n| 28 Apr 2026 | ₹219.61 |\n| 18 May 2026 | ₹219.80 |\n| 04 Jun 2026 | ₹220.33 |\n| 23 Jun 2026 | ₹227.90 |\n| 12 Jul 2026 | ₹231.57 |\n| 29 Jul 2026 | ₹232.75 |\n| 16 Aug 2026 | ₹236.91 |\n| 02 Sep 2026 | ₹235.49 |\n| 21 Sep 2026 | ₹229.93 |\n| 11 Oct 2026 | ₹219.30 |\n| 28 Oct 2026 | ₹217.64 |\n| 17 Nov 2026 | ₹228.63 |\n| 06 Dec 2026 | ₹233.53 |\n| 23 Dec 2026 | ₹230.81 |\n\n| Repo | Unspecified | Repo | 6.04% |",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 302,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-04",
-    "text": "General: | 03 Dec 2026 | ₹231.60 |\n| 22 Dec 2026 | ₹233.24 |\n\n| Repo | Unspecified | Repo | 6.04% |\n| --- | --- | --- | --- |\n| The Federal Bank Ltd | Financial | Equity | 4.39% |\n| AU Small Finance Bank Ltd | Financial | Equity | 3.76% |\n| Max Financial Services Ltd | Financial | Equity | 3.40% |\n| Glenmark Pharmaceuticals Ltd | Healthcare | Equity | 3.39% |\n| Indian Bank | Financial | Equity | 3.22% |\n| Balkrishna Industries Ltd | Consumer Discretionary | Equity | 3.16% |\n| Coforge Ltd | Technology | Equity | 2.99% |\n| Ipca Laboratories Ltd | Healthcare | Equity | 2.90% |\n| Marico Ltd | Consumer Staples | Equity | 2.66% |\n| Fortis Healthcare Ltd | Healthcare | Equity | 2.42% |\n| Aurobindo Pharma Ltd | Healthcare | Equity | 2.26% |\n| Hindustan Petroleum Corporation Ltd | Energy & Utilities | Equity | 2.14% |\n| Vishal Mega Mart Ltd. | Consumer Discretionary | Equity | 2.10% |\n| United Spirits Ltd | Consumer Staples | Equity | 2.07% |",
+    "text": "General: | 06 Dec 2026 | ₹233.53 |\n| 23 Dec 2026 | ₹230.81 |\n\n| Repo | Unspecified | Repo | 6.04% |\n| --- | --- | --- | --- |\n| The Federal Bank Ltd | Financial | Equity | 4.39% |\n| AU Small Finance Bank Ltd | Financial | Equity | 3.76% |\n| Max Financial Services Ltd | Financial | Equity | 3.40% |\n| Glenmark Pharmaceuticals Ltd | Healthcare | Equity | 3.39% |\n| Indian Bank | Financial | Equity | 3.22% |\n| Balkrishna Industries Ltd | Consumer Discretionary | Equity | 3.16% |\n| Coforge Ltd | Technology | Equity | 2.99% |\n| Ipca Laboratories Ltd | Healthcare | Equity | 2.90% |\n| Marico Ltd | Consumer Staples | Equity | 2.66% |\n| Fortis Healthcare Ltd | Healthcare | Equity | 2.42% |\n| Aurobindo Pharma Ltd | Healthcare | Equity | 2.26% |\n| Hindustan Petroleum Corporation Ltd | Energy & Utilities | Equity | 2.14% |\n| Vishal Mega Mart Ltd. | Consumer Discretionary | Equity | 2.10% |\n| United Spirits Ltd | Consumer Staples | Equity | 2.07% |",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 289,
     "chunk_type": "split_table"
   },
@@ -45,7 +45,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 298,
     "chunk_type": "split_table"
   },
@@ -55,7 +55,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 286,
     "chunk_type": "split_table"
   },
@@ -65,7 +65,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 290,
     "chunk_type": "split_table"
   },
@@ -75,7 +75,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 288,
     "chunk_type": "split_table"
   },
@@ -85,7 +85,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 322,
     "chunk_type": "split_table"
   },
@@ -95,7 +95,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 351,
     "chunk_type": "split_table"
   },
@@ -105,17 +105,17 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "General",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 138,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-12",
-    "text": "Sector Allocation: Min. for 1st investment\n\nMin. for 2nd investment\n\nMin. for SIP\n\n| +13.8% | +19.3% | +18.4% | +19.7% |\n| --- | --- | --- | --- |\n| +12.6% | +15.9% | +17.4% | +18.4% |\n| 13 | 4 | 8 | -- |\n\nHDFC Mid Cap Fund Direct Growth\n\nH SIF Equity Ex Top 100 Long Short Fund Direct Growth\n\nHDFC Small Cap Fund Direct Growth\n\nHDFC Retirement Fund Equity Plan Direct Growth\n\nHDFC Retirement Fund Hybrid Equity Plan Direct Growth\n\nHDFC Retirement Fund Hybrid Debt Plan Direct Growth\n\nHDFC Children's Fund Direct Plan\n\nHDFC Flexi Cap Direct Plan Growth\n\nHDFC Focused Fund Direct Growth\n\nHDFC Infrastructure Fund Direct Growth\n\nHDFC Conservative Hybrid Fund Direct Growth\n\nHDFC Equity Savings Direct Plan Growth\n\nHDFC Multi Asset Allocation Fund Direct Growth\n\nHDFC Aggressive Hybrid Fund Direct Plan Growth\n\nHDFC Large Cap Fund Direct Growth\n\nHDFC Large & Mid Cap Fund Direct Growth\n\nHDFC Dividend Yield Fund Direct Growth\n\nHDFC Housing Opportunities Fund Direct Growth\n\nHDFC Multi Asset Active FoF Direct Growth\n\nHDFC Banking & Financial Services Fund Direct Growth\n\nHDFC Multi Cap Fund Direct Growth\n\nHDFC Business Cycle Fund Direct Growth\n\nHDFC MNC Fund Direct Growth\n\nHDFC Defence Fund Direct Growth\n",
+    "text": "Sector Allocation: Min. for 1st investment\n\nMin. for 2nd investment\n\nMin. for SIP\n\n| +13.4% | +19.3% | +18.3% | +19.6% |\n| --- | --- | --- | --- |\n| +12.6% | +15.9% | +17.4% | +18.4% |\n| 13 | 4 | 8 | -- |\n\nHDFC Mid Cap Fund Direct Growth\n\nH SIF Equity Ex Top 100 Long Short Fund Direct Growth\n\nHDFC Small Cap Fund Direct Growth\n\nHDFC Retirement Fund Equity Plan Direct Growth\n\nHDFC Retirement Fund Hybrid Equity Plan Direct Growth\n\nHDFC Retirement Fund Hybrid Debt Plan Direct Growth\n\nHDFC Children's Fund Direct Plan\n\nHDFC Flexi Cap Direct Plan Growth\n\nHDFC Focused Fund Direct Growth\n\nHDFC Infrastructure Fund Direct Growth\n\nHDFC Conservative Hybrid Fund Direct Growth\n\nHDFC Equity Savings Direct Plan Growth\n\nHDFC Multi Asset Allocation Fund Direct Growth\n\nHDFC Aggressive Hybrid Fund Direct Plan Growth\n\nHDFC Large Cap Fund Direct Growth\n\nHDFC Large & Mid Cap Fund Direct Growth\n\nHDFC Dividend Yield Fund Direct Growth\n\nHDFC Housing Opportunities Fund Direct Growth\n\nHDFC Multi Asset Active FoF Direct Growth\n\nHDFC Banking & Financial Services Fund Direct Growth\n\nHDFC Multi Cap Fund Direct Growth\n\nHDFC Business Cycle Fund Direct Growth\n\nHDFC MNC Fund Direct Growth\n\nHDFC Defence Fund Direct Growth\n",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 330,
     "chunk_type": "split_table"
   },
@@ -125,7 +125,7 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 337,
     "chunk_type": "split_table"
   },
@@ -135,27 +135,27 @@
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 331,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-15",
-    "text": "Sector Allocation: and take a few minutes to complete\n\nOnce you are done with that, you can start investing in HDFC Mid Cap Fund Direct Growth as SIP or lumpsum as per your\ninvestment objective and risk tolerance\n\nThe HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.73% since its inception.\n\nThe term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual\ncharges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.59% as of 24 Dec 2026...\n\nThe AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 24 Dec 2026.\n\nIf you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or\nweb and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your\ndesired amount or if you wish to redeem the entire holding amount then select the 'redeem all' checkbox.\n\nYou can select either SIP or Lumpsum investment of HDFC Mid Cap Fund Direct Growth based on\nyour investment objective and risk tolerance.\n\nThe NAV of HDFC Mid Cap Fund Direct Growth is ₹233.24 as of 23 Dec 2026.\n",
+    "text": "Sector Allocation: and take a few minutes to complete\n\nOnce you are done with that, you can start investing in HDFC Mid Cap Fund Direct Growth as SIP or lumpsum as per your\ninvestment objective and risk tolerance\n\nThe HDFC Mid Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 19.64% since its inception.\n\nThe term Expense Ratio used for HDFC Mid Cap Fund Direct Growth or any other mutual fund is the annual\ncharges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Mid Cap Fund Direct Growth is 0.59% as of 25 Dec 2026...\n\nThe AUM, short for Assets Under Management of HDFC Mid Cap Fund Direct Growth is ₹1,09,847.79Cr as of 25 Dec 2026.\n\nIf you want to sell your HDFC Mid Cap Fund Direct Growth holdings, go to your holding on the app or\nweb and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your\ndesired amount or if you wish to redeem the entire holding amount then select the 'redeem all' checkbox.\n\nYou can select either SIP or Lumpsum investment of HDFC Mid Cap Fund Direct Growth based on\nyour investment objective and risk tolerance.\n\nThe NAV of HDFC Mid Cap Fund Direct Growth is ₹230.81 as of 24 Dec 2026.\n",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 306,
     "chunk_type": "split_table"
   },
   {
     "chunk_id": "hdfc-mid-cap-chunk-16",
-    "text": "Sector Allocation: \nYou can select either SIP or Lumpsum investment of HDFC Mid Cap Fund Direct Growth based on\nyour investment objective and risk tolerance.\n\nThe NAV of HDFC Mid Cap Fund Direct Growth is ₹233.24 as of 23 Dec 2026.\n\nThe PE ratio ratio of HDFC Mid Cap Fund Direct Growth is determined by dividing the market price by\nits earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value\nper share (BVPS).",
+    "text": "Sector Allocation: \nYou can select either SIP or Lumpsum investment of HDFC Mid Cap Fund Direct Growth based on\nyour investment objective and risk tolerance.\n\nThe NAV of HDFC Mid Cap Fund Direct Growth is ₹230.81 as of 24 Dec 2026.\n\nThe PE ratio ratio of HDFC Mid Cap Fund Direct Growth is determined by dividing the market price by\nits earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value\nper share (BVPS).",
     "scheme_name": "HDFC Mid Cap Fund",
     "section_title": "Sector Allocation",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-25",
     "token_count": 107,
     "chunk_type": "split_table"
   }
