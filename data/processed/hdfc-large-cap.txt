@@ -5,65 +5,65 @@ Use left and right arrow keys to step through sampled data points.
 | Date | NAV |
 | --- | --- |
 | 31 Dec 2023 | ₹1,050.31 |
-| 16 Jan 2024 | ₹1,052.19 |
+| 17 Jan 2024 | ₹1,049.79 |
 | 06 Feb 2024 | ₹1,079.83 |
-| 22 Feb 2024 | ₹1,090.07 |
+| 25 Feb 2024 | ₹1,086.11 |
 | 13 Mar 2024 | ₹1,091.46 |
-| 01 Apr 2024 | ₹1,109.84 |
+| 02 Apr 2024 | ₹1,110.50 |
 | 22 Apr 2024 | ₹1,106.26 |
-| 09 May 2024 | ₹1,097.49 |
+| 12 May 2024 | ₹1,097.70 |
 | 29 May 2024 | ₹1,125.27 |
-| 17 Jun 2024 | ₹1,171.27 |
+| 18 Jun 2024 | ₹1,167.46 |
 | 04 Jul 2024 | ₹1,207.81 |
-| 23 Jul 2024 | ₹1,214.83 |
+| 24 Jul 2024 | ₹1,214.47 |
 | 11 Aug 2024 | ₹1,221.74 |
-| 28 Aug 2024 | ₹1,259.39 |
+| 29 Aug 2024 | ₹1,264.33 |
 | 16 Sep 2024 | ₹1,275.28 |
-| 03 Oct 2024 | ₹1,252.22 |
+| 06 Oct 2024 | ₹1,237.65 |
 | 22 Oct 2024 | ₹1,220.07 |
-| 10 Nov 2024 | ₹1,200.43 |
+| 11 Nov 2024 | ₹1,187.90 |
 | 01 Dec 2024 | ₹1,207.46 |
-| 17 Dec 2024 | ₹1,201.07 |
+| 18 Dec 2024 | ₹1,190.55 |
 | 06 Jan 2025 | ₹1,180.35 |
-| 22 Jan 2025 | ₹1,151.56 |
+| 23 Jan 2025 | ₹1,145.10 |
 | 10 Feb 2025 | ₹1,140.46 |
-| 27 Feb 2025 | ₹1,096.80 |
+| 02 Mar 2025 | ₹1,097.27 |
 | 19 Mar 2025 | ₹1,146.52 |
-| 06 Apr 2025 | ₹1,098.84 |
+| 07 Apr 2025 | ₹1,116.59 |
 | 28 Apr 2025 | ₹1,197.18 |
-| 15 May 2025 | ₹1,222.61 |
+| 18 May 2025 | ₹1,221.05 |
 | 03 Jun 2025 | ₹1,204.73 |
-| 19 Jun 2025 | ₹1,223.09 |
+| 22 Jun 2025 | ₹1,217.50 |
 | 08 Jul 2025 | ₹1,245.52 |
-| 24 Jul 2025 | ₹1,230.13 |
+| 27 Jul 2025 | ₹1,220.64 |
 | 12 Aug 2025 | ₹1,213.23 |
-| 01 Sep 2025 | ₹1,213.86 |
+| 02 Sep 2025 | ₹1,221.50 |
 | 18 Sep 2025 | ₹1,250.60 |
-| 07 Oct 2025 | ₹1,233.69 |
+| 08 Oct 2025 | ₹1,237.53 |
 | 28 Oct 2025 | ₹1,273.41 |
-| 16 Nov 2025 | ₹1,273.89 |
+| 17 Nov 2025 | ₹1,270.26 |
 | 03 Dec 2025 | ₹1,271.26 |
-| 21 Dec 2025 | ₹1,278.41 |
+| 22 Dec 2025 | ₹1,279.98 |
 | 08 Jan 2026 | ₹1,269.87 |
-| 28 Jan 2026 | ₹1,247.60 |
+| 29 Jan 2026 | ₹1,244.19 |
 | 16 Feb 2026 | ₹1,279.28 |
-| 05 Mar 2026 | ₹1,219.41 |
+| 08 Mar 2026 | ₹1,195.36 |
 | 24 Mar 2026 | ₹1,157.98 |
-| 14 Apr 2026 | ₹1,200.53 |
+| 15 Apr 2026 | ₹1,199.59 |
 | 04 May 2026 | ₹1,187.11 |
-| 20 May 2026 | ₹1,175.18 |
+| 21 May 2026 | ₹1,178.66 |
 | 09 Jun 2026 | ₹1,159.41 |
-| 28 Jun 2026 | ₹1,210.96 |
+| 29 Jun 2026 | ₹1,211.25 |
 | 15 Jul 2026 | ₹1,231.72 |
-| 02 Aug 2026 | ₹1,267.42 |
+| 03 Aug 2026 | ₹1,258.94 |
 | 19 Aug 2026 | ₹1,244.63 |
-| 06 Sep 2026 | ₹1,224.38 |
+| 07 Sep 2026 | ₹1,218.25 |
 | 24 Sep 2026 | ₹1,189.08 |
-| 13 Oct 2026 | ₹1,152.58 |
+| 14 Oct 2026 | ₹1,169.42 |
 | 02 Nov 2026 | ₹1,197.56 |
-| 19 Nov 2026 | ₹1,298.57 |
+| 22 Nov 2026 | ₹1,277.91 |
 | 09 Dec 2026 | ₹1,286.27 |
-| 28 Dec 2026 | ₹1,273.38 |
+| 29 Dec 2026 | ₹1,264.07 |
 
 | ICICI Bank Ltd | Financial | Equity | 10.36% |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ Use left and right arrow keys to step through sampled data points.
 | Mankind Pharma Ltd. | Healthcare | Equity | 1.79% |
 | NTPC Ltd | Energy & Utilities | Equity | 1.79% |
 | Tata Motors Ltd | Industrials | Equity | 1.76% |
-| Repo | Unspecified | Repo | 1.71% |
+| Repo | Unspecified | Govt. Bond | 1.71% |
 | United Spirits Ltd | Consumer Staples | Equity | 1.68% |
 | Max Healthcare Institute Ltd | Healthcare | Equity | 1.67% |
 | ICICI Prudential Asset Management Company Ltd. | Financial | Equity | 1.58% |
@@ -109,13 +109,13 @@ Use left and right arrow keys to step through sampled data points.
 | CG Power & Industrial Solutions Ltd | Industrials | Equity | 0.53% |
 | Hitachi Energy India Ltd | Industrials | Equity | 0.52% |
 | Bharat Electronics Ltd | Industrials | Equity | 0.49% |
-| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | GOI Securities | 0.45% |
+| GOVERNMENT OF INDIA 36185 GOI 07JL40 6.68 FV RS 100 | Entities | Govt. Bond | 0.45% |
 | Jio Platforms Ltd | Technology | Equity | 0.45% |
 | DLF Ltd | Real Estate | Equity | 0.41% |
 | Tata Motors Ltd | Consumer Discretionary | Equity | 0.33% |
 | Billionbrains Garage Ventures Ltd. | Financial | Equity | 0.31% |
 | Cummins India Ltd | Industrials | Equity | 0.24% |
-| Net Payables | Unspecified | Net Payables | -0.10% |
+| Net Payables | Unspecified | Payables (Due Out) | -0.10% |
 
 ICICI Bank Ltd
 
@@ -223,10 +223,10 @@ Min. for 2nd investment
 
 Min. for SIP
 
-| +6.7% | +12.2% | +13.7% | +13.1% |
+| +6.4% | +12.0% | +13.4% | +13.0% |
 | --- | --- | --- | --- |
 | +8.9% | +11.0% | +13.8% | +13.0% |
-| 55 | 9 | 14 | -- |
+| 53 | 8 | 12 | -- |
 
 HDFC Large Cap Fund Direct Growth
 
@@ -395,12 +395,12 @@ and take a few minutes to complete
 Once you are done with that, you can start investing in HDFC Large Cap Fund Direct Growth as SIP or lumpsum as per your
 investment objective and risk tolerance
 
-The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 13.07% since its inception.
+The HDFC Large Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 12.98% since its inception.
 
 The term Expense Ratio used for HDFC Large Cap Fund Direct Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 30 Dec 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Large Cap Fund Direct Growth is 0.81% as of 31 Dec 2026...
 
-The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 30 Dec 2026.
+The AUM, short for Assets Under Management of HDFC Large Cap Fund Direct Growth is ₹41,863.23Cr as of 31 Dec 2026.
 
 If you want to sell your HDFC Large Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -409,7 +409,7 @@ desired amount or if you wish to redeem the entire holding amount then select th
 You can select either SIP or Lumpsum investment of HDFC Large Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 
-The NAV of HDFC Large Cap Fund Direct Growth is ₹1,273.38 as of 29 Dec 2026.
+The NAV of HDFC Large Cap Fund Direct Growth is ₹1,264.07 as of 30 Dec 2026.
 
 The PE ratio ratio of HDFC Large Cap Fund Direct Growth is determined by dividing the market price by
 its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value
