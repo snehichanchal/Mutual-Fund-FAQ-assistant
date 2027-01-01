@@ -24,46 +24,46 @@ Use left and right arrow keys to step through sampled data points.
 | 11 Nov 2024 | ₹155.55 |
 | 01 Dec 2024 | ₹159.19 |
 | 18 Dec 2024 | ₹160.74 |
-| 06 Jan 2025 | ₹157.93 |
+| 07 Jan 2025 | ₹156.29 |
 | 23 Jan 2025 | ₹144.99 |
-| 10 Feb 2025 | ₹138.86 |
+| 11 Feb 2025 | ₹138.36 |
 | 02 Mar 2025 | ₹128.08 |
-| 19 Mar 2025 | ₹134.49 |
+| 20 Mar 2025 | ₹136.70 |
 | 07 Apr 2025 | ₹132.09 |
-| 28 Apr 2025 | ₹141.69 |
+| 29 Apr 2025 | ₹139.53 |
 | 18 May 2025 | ₹151.28 |
-| 03 Jun 2025 | ₹154.82 |
+| 04 Jun 2025 | ₹155.39 |
 | 22 Jun 2025 | ₹154.11 |
-| 08 Jul 2025 | ₹161.47 |
+| 09 Jul 2025 | ₹161.85 |
 | 27 Jul 2025 | ₹159.64 |
-| 12 Aug 2025 | ₹158.74 |
+| 13 Aug 2025 | ₹157.81 |
 | 02 Sep 2025 | ₹162.06 |
-| 18 Sep 2025 | ₹165.87 |
+| 21 Sep 2025 | ₹164.83 |
 | 08 Oct 2025 | ₹160.95 |
-| 28 Oct 2025 | ₹165.07 |
+| 29 Oct 2025 | ₹164.85 |
 | 17 Nov 2025 | ₹161.91 |
-| 03 Dec 2025 | ₹159.40 |
+| 04 Dec 2025 | ₹158.42 |
 | 22 Dec 2025 | ₹159.18 |
-| 08 Jan 2026 | ₹155.08 |
-| 29 Jan 2026 | ₹152.91 |
-| 16 Feb 2026 | ₹154.23 |
-| 08 Mar 2026 | ₹143.64 |
-| 24 Mar 2026 | ₹141.55 |
-| 15 Apr 2026 | ₹150.84 |
-| 04 May 2026 | ₹152.43 |
-| 21 May 2026 | ₹152.64 |
-| 09 Jun 2026 | ₹151.48 |
-| 29 Jun 2026 | ₹156.83 |
-| 15 Jul 2026 | ₹160.68 |
-| 03 Aug 2026 | ₹164.01 |
-| 19 Aug 2026 | ₹161.27 |
-| 07 Sep 2026 | ₹160.59 |
-| 24 Sep 2026 | ₹159.82 |
-| 14 Oct 2026 | ₹155.04 |
-| 02 Nov 2026 | ₹150.22 |
-| 22 Nov 2026 | ₹155.31 |
-| 09 Dec 2026 | ₹156.53 |
-| 29 Dec 2026 | ₹153.04 |
+| 11 Jan 2026 | ₹153.87 |
+| 01 Feb 2026 | ₹151.58 |
+| 17 Feb 2026 | ₹154.60 |
+| 09 Mar 2026 | ₹146.38 |
+| 26 Mar 2026 | ₹138.86 |
+| 16 Apr 2026 | ₹152.70 |
+| 05 May 2026 | ₹154.93 |
+| 24 May 2026 | ₹153.84 |
+| 10 Jun 2026 | ₹150.44 |
+| 30 Jun 2026 | ₹156.97 |
+| 16 Jul 2026 | ₹160.53 |
+| 04 Aug 2026 | ₹164.87 |
+| 20 Aug 2026 | ₹161.46 |
+| 08 Sep 2026 | ₹159.88 |
+| 27 Sep 2026 | ₹157.26 |
+| 15 Oct 2026 | ₹155.06 |
+| 03 Nov 2026 | ₹152.57 |
+| 24 Nov 2026 | ₹155.10 |
+| 10 Dec 2026 | ₹156.20 |
+| 30 Dec 2026 | ₹153.92 |
 
 | Repo | Unspecified | Govt. Bond | 8.99% |
 | --- | --- | --- | --- |
@@ -345,7 +345,7 @@ Min. for 2nd investment
 
 Min. for SIP
 
-| +5.7% | +13.0% | +17.7% | +17.6% |
+| +5.7% | +12.8% | +17.7% | +17.6% |
 | --- | --- | --- | --- |
 | +11.8% | +15.8% | +18.8% | +19.9% |
 | 35 | 16 | 7 | -- |
@@ -520,9 +520,9 @@ investment objective and risk tolerance
 The HDFC Small Cap Fund Direct Growth has been there from 01 Jan 2013 and the average annual returns provided by this fund is 17.55% since its inception.
 
 The term Expense Ratio used for HDFC Small Cap Fund Direct Growth or any other mutual fund is the annual
-charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.64% as of 31 Dec 2026...
+charges one needs to pay to the Mutual Fund company for managing your investments in that fund. The Expense Ratio of HDFC Small Cap Fund Direct Growth is 0.64% as of 01 Jan 2027...
 
-The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 31 Dec 2026.
+The AUM, short for Assets Under Management of HDFC Small Cap Fund Direct Growth is ₹40,825.89Cr as of 01 Jan 2027.
 
 If you want to sell your HDFC Small Cap Fund Direct Growth holdings, go to your holding on the app or
 web and simply click on it. You will get two options - redeem & invest more; click on redeem and enter your
@@ -531,7 +531,7 @@ desired amount or if you wish to redeem the entire holding amount then select th
 You can select either SIP or Lumpsum investment of HDFC Small Cap Fund Direct Growth based on
 your investment objective and risk tolerance.
 
-The NAV of HDFC Small Cap Fund Direct Growth is ₹153.04 as of 30 Dec 2026.
+The NAV of HDFC Small Cap Fund Direct Growth is ₹153.92 as of 31 Dec 2026.
 
 The PE ratio ratio of HDFC Small Cap Fund Direct Growth is determined by dividing the market price by
 its earnings per share and the PB ratio of the same is evaluated by dividing the stock price per share by its book value
